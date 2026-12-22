@@ -34,4 +34,4 @@ jobs:
       - run: mkdir -p test-results && mise run ci
       - name: Report lint and test results
         if: ${{ !cancelled() }}
-        uses: CallumKerson/test-reports-action@a4d5c4b4345ee9ddb62623a091af0bd90e322094 # v0.2.1
+        uses: CallumKerson/test-reports-action@b21cf603e65384b4458a13057ee97b68bb25c82c # v0.3.1
